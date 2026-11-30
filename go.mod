@@ -3,7 +3,7 @@ module github.com/FasterEdge/MiniGreat-Receiver
 go 1.27.4
 
 require (
-	github.com/eclipse/paho.mqtt.golang v1.5.1
+	github.com/eclipse/paho.mqtt.golang v1.5.2
 	github.com/godbus/dbus/v5 v5.2.4
 	github.com/gorilla/websocket v1.5.3
 	go.bug.st/serial v1.8.0
